@@ -54,7 +54,7 @@ Trabalho com aplicações web, front-end moderno, diferentes versões do .NET, S
 * SQL Server
 * Desenvolvimento front-end moderno
 * Versionamento e evolução de aplicações .NET
-* DDD, Value Objects e organização de regras de negócio
+* Clean Code e DDD
 
 ---
 
