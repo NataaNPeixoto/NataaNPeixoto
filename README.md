@@ -54,5 +54,5 @@ Gosto de entender o problema de negócio antes de escrever código. Também atuo
 
 <div align="left">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=NataaNPeixoto&show_icons=true&theme=react&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NataaNPeixoto&layout=compact&langs_count=7&theme=react" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NataaNPeixoto&layout=compact&langs_count=8&theme=react" />
 </div>
